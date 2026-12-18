@@ -18,4 +18,4 @@ Ushbu loyiha Flowgorithm dasturida yaratilgan oddiy kalkulyatordir.
 Flowgorithm
 
 ### Muallif
-Bonu
+Ruxshonaxon
